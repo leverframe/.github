@@ -1,0 +1,25 @@
+name: Feature request
+description: A new capability or change in behavior
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: What should exist or behave differently? One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The problem or reason. Link the issue/task if one exists.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Alternatives considered, constraints, prior art.
+    validations:
+      required: false
